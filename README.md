@@ -47,6 +47,7 @@ Sau khi mở app (người dùng tự làm, AI hướng dẫn):
 - Trong app: tab **Tạo video** › chọn kênh › (bấm «Nghiên cứu đề» xem video đối thủ đang nổ, chọn mẫu) › gõ đề › GIAO VIỆC →
   app chép sẵn 1 câu → dán vào Claude/Codex → Enter.
 - Hoặc nói thẳng: «Dùng app 3 KÊNH làm video kênh Lật Lại Hồ Sơ về vụ …».
+- Mỗi ngày: «Dùng app 3 KÊNH xem hôm nay kênh … nên làm gì» (`td_hom_nay`) → 5 đề đa dạng, chọn số là làm.
 - AI gọi `td_bat_dau` → `td_huong_dan(kenh)` → làm A–Z. Giữ cửa sổ app MỞ.
 - **Video xong tự vào ổ D theo kênh, đánh số 1, 2, 3…** (`td_xuat`): `D:\<TÊN KÊNH>\<số> - <tiêu đề>\` gồm `1-VIDEO.mp4`,
   `2-BIA.png`, `3-TIEU DE MO TA.txt`. Tạo sẵn thư mục 3 kênh: «Dùng app 3 KÊNH tạo sẵn thư mục cho 3 kênh ở ổ D» (`td_tao_thu_muc_kenh`).

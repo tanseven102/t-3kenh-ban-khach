@@ -47,7 +47,16 @@ Sau khi mở app (người dùng tự làm, AI hướng dẫn):
 - Trong app: tab **Tạo video** › chọn kênh › (bấm «Nghiên cứu đề» xem video đối thủ đang nổ, chọn mẫu) › gõ đề › GIAO VIỆC →
   app chép sẵn 1 câu → dán vào Claude/Codex → Enter.
 - Hoặc nói thẳng: «Dùng app 3 KÊNH làm video kênh Lật Lại Hồ Sơ về vụ …».
-- AI gọi `td_bat_dau` → `td_huong_dan(kenh)` → làm A–Z. Giữ cửa sổ app MỞ. Video + bìa + SEO ở `Documents\3Kenh\video\<tên>\`.
+- AI gọi `td_bat_dau` → `td_huong_dan(kenh)` → làm A–Z. Giữ cửa sổ app MỞ.
+- **Video xong tự vào ổ D theo kênh, đánh số 1, 2, 3…** (`td_xuat`): `D:\<TÊN KÊNH>\<số> - <tiêu đề>\` gồm `1-VIDEO.mp4`,
+  `2-BIA.png`, `3-TIEU DE MO TA.txt`. Tạo sẵn thư mục 3 kênh: «Dùng app 3 KÊNH tạo sẵn thư mục cho 3 kênh ở ổ D» (`td_tao_thu_muc_kenh`).
+  Đăng theo thứ tự số, số nhỏ trước.
 
 ## Cập nhật
 Nút **⟳ UPDATE** góc trên phải — bản mới tự tải + cài, video, cài đặt, KEY giữ nguyên.
+
+## Hướng dẫn bằng hình
+- [Cài 1 lần](huong-dan/0-CAI-DAT.png)
+- [Hồ Sơ Giang Hồ](huong-dan/1-HO-SO-GIANG-HO.png)
+- [Lật Lại Hồ Sơ](huong-dan/2-LAT-LAI-HO-SO.png)
+- [Tinh Hoa Showbiz](huong-dan/3-TINH-HOA-SHOWBIZ.png)
